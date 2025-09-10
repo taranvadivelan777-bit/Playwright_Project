@@ -28,7 +28,7 @@ test('Complete End-to-End Checkout Flow', async ({ page }) => {
   // Checkout Step One
   await cartPage.clickCheckout();
   await checkoutOne.verifyStepOnePage();
-  await checkoutOne.fillInfo('Kunaljit', 'Roy', '799003');
+  await checkoutOne.fillInfo('Taran', 'V', '123456');
   await checkoutOne.clickContinue();
 
   // Checkout Step Two
