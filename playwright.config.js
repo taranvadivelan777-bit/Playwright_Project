@@ -32,6 +32,7 @@ export default defineConfig({
       outputFolder: 'playwright-report',
       open: 'on-failure'
     }],
+    ['junit', { outputFile: 'test-results/junit.xml' }],
 
     // 3. JSON reporter for programmatic processing.
     ['json', {
